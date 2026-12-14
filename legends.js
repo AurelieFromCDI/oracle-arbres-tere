@@ -2,6 +2,8 @@
    Chaque légende est un objet :
    { title, text, sig, tree, date, fondatrice }
    Les entrées "fondatrice" sont des exemples posés par l'équipe du projet.
+   Les textes d'élèves sont relus pour l'orthographe et la ponctuation,
+   mais leurs tournures et leur style sont conservés.
 */
 var LEGENDS = [
   {
@@ -12,19 +14,19 @@ var LEGENDS = [
   },
   {
     title: "L'année où le robinier venu d'Amérique par erreur a changé",
-    text: "On raconte que du temps où Thère n'était encore qu'un champs, on voyait des arbres arriver d'on ne savait d'où ils venaient. On n'entendait pas le chant des oiseaux mais on entendait des voix de notre propre passé ou la voix d'une autre personne. Si tu dis la vérité rien ne sert à se forger dessus car tu le sais que tu ne tiendras pas ta promesse car tu la trahiras à coup sûr.",
+    text: "On raconte que du temps où Thère n'était encore qu'un champ, on voyait des arbres arriver d'on ne savait d'où ils venaient. On n'entendait pas le chant des oiseaux, mais on entendait des voix de notre propre passé, ou la voix d'une autre personne. Si tu dis la vérité, rien ne sert à te forger dessus, car tu sais bien que tu ne tiendras pas ta promesse : tu la trahiras à coup sûr.",
     sig: "Léo Poelaert",
     date: "2026-12-14"
   },
   {
     title: "La boîte à secrets",
-    text: "On raconte qu'autre fois, du temps où Thère n'était encore qu'un champs, il y avait un arbre, un immense arbre, qui était planté au milieu du champs. Dans cet arbre il y avait une petite trappe ; la seule chose qui pouvait passer dans cette trappe étaient des lettres. Deux amis, deux jeunes hommes : Arthur et Nathanaël. C'est eux qui ont découvert cette petite trappe dans l'arbre. Les parents de ces deux amis se détestaient. Pour éviter que leurs parents les voient ensemble, les jeunes hommes s'écrivaient des lettres et les déposaient dans la petite trappe de l'arbre.\n\nÀ leurs vingt et un ans, Arthur et Nathanaël décidèrent de partir tous les deux. Leurs parents n'étaient pas d'accord, mais les garçons, un soir de pleine lune, se retrouvèrent à l'immense arbre puis ils partirent sans dire un mot à personne. Le voyage était assez long, leur destination finale était la Bourgogne.\n\nLes deux amis créèrent un vignoble. C'était leur rêve d'enfance, et ils avaient réussi à le réaliser malgré la désapprobation de leurs parents.",
+    text: "On raconte qu'autrefois, du temps où Thère n'était encore qu'un champ, il y avait un arbre, un immense arbre, qui était planté au milieu du champ. Dans cet arbre il y avait une petite trappe ; la seule chose qui pouvait passer dans cette trappe, ce étaient des lettres. Deux amis, deux jeunes hommes : Arthur et Nathanaël. C'est eux qui ont découvert cette petite trappe dans l'arbre. Les parents de ces deux amis se détestaient. Pour éviter que leurs parents les voient ensemble, les jeunes hommes s'écrivaient des lettres et les déposaient dans la petite trappe de l'arbre.\n\nÀ leurs vingt et un ans, Arthur et Nathanaël décidèrent de partir tous les deux. Leurs parents n'étaient pas d'accord, mais les garçons, un soir de pleine lune, se retrouvèrent à l'immense arbre, puis ils partirent sans dire un mot à personne. Le voyage était assez long ; leur destination finale était la Bourgogne.\n\nLes deux amis créèrent un vignoble. C'était leur rêve d'enfance, et ils avaient réussi à le réaliser malgré la désapprobation de leurs parents.",
     sig: "Une élève anonyme",
     date: "2026-12-14"
   },
   {
     title: "100 ans et toujours le même secret pour le tilleul",
-    text: "Le tilleul qui fleurit en plein janvier, bizarre ? Cela fait 100 ans qu'il pousse à ce mois-ci et c'est le seul parmi tous ces tilleuls. Pourquoi celui-là et pas un autre ? Il nous cache quelque chose ? De plus, tous les jours depuis 100 ans, à 12 h pile, une ombre pointe du mauvais sens.\n\nCet arbre est implanté dans un lycée, un lycée où tout le monde est soudé ; on voit souvent des histoires d'amour se créer en dessous des arbres, comme si c'était un coin de paix, de calme, où tout est plus facile à dire.\n\nSous ce tilleul du lycée de Thère, qui autrefois était un château, une grande promesse s'est faite.\n\nC'était un château gardé par de grandes personnes, des personnes importantes. Se sont-elles fait une grande promesse sous ce tilleul ?\n\nLa légende raconte que quiconque allant sous cet arbre pour se faire une promesse, celle-ci sera tenue à vie et pour le reste des siècles.",
+    text: "Le tilleul qui fleurit en plein janvier, bizarre ? Cela fait 100 ans qu'il pousse à ce mois-ci, et c'est le seul parmi tous ces tilleuls. Pourquoi celui-là et pas un autre ? Nous cache-t-il quelque chose ? De plus, tous les jours depuis 100 ans, à 12 h pile, une ombre pointe du mauvais sens.\n\nCet arbre est implanté dans un lycée, un lycée où tout le monde est soudé ; on voit souvent des histoires d'amour se créer en dessous des arbres, comme si c'était un coin de paix, de calme, où tout est plus facile à dire.\n\nSous ce tilleul du lycée de Thère, qui autrefois était un château, une grande promesse s'est faite.\n\nC'était un château gardé par de grandes personnes, des personnes importantes. Se sont-elles fait une grande promesse sous ce tilleul ?\n\nLa légende raconte que quiconque va sous cet arbre pour se faire une promesse, celle-ci sera tenue à vie, et pour le reste des siècles.",
     sig: "Poupette",
     date: "2026-12-14"
   },
@@ -36,7 +38,7 @@ var LEGENDS = [
   },
   {
     title: "Les trois frères arbres",
-    text: "C'est l'histoire des trois arbres, chacun planté à intervalle de temps d'une année. Le plus vieil arbre, avide de place, prenait la plus grande place du champs, laissant ainsi peu de place pour les deux autres. Mais cet arbre ne s'était pas bien situé : le soleil tapait dans ses yeux. Le deuxième arbre suivit son exemple, mais se trompa aussi et finit à contre-jour. Le troisième arbre, plus malin que les deux autres, se mit à l'ombre, là où on ne le voit pas au crépuscule : même le meilleur des appareils photo ne pouvait pas le voir.",
+    text: "C'est l'histoire des trois arbres, chacun planté à un intervalle de temps d'une année. Le plus vieil arbre, avide de place, prenait la plus grande place du champ, laissant ainsi peu de place pour les deux autres. Mais cet arbre ne s'était pas bien situé : le soleil tapait dans ses yeux. Le deuxième arbre suivit son exemple, mais se trompa aussi et finit à contre-jour. Le troisième arbre, plus malin que les deux autres, se mit à l'ombre, là où on ne le voit pas au crépuscule : même le meilleur des appareils photo ne pouvait pas le voir.",
     sig: "Madame Mime",
     date: "2026-12-14"
   },
@@ -49,56 +51,56 @@ var LEGENDS = [
   },
   {
     title: "L'arbre et le disparu",
-    text: "C'était un élève qui était toujours en retard en cours d'agronomie car il oubliait toujours ses clefs de cadenas. Un jour, il arriva à l'heure au cours et ce jour-là, c'était plantation d'arbre. Quelques mois après ce cours d'agronomie, il alla voir si l'arbre qu'il avait planté avait poussé, et depuis ce jour personne ne l'a revu. Plus aucune trace de lui.",
+    text: "C'était un élève qui était toujours en retard en cours d'agronomie, car il oubliait toujours ses clefs de cadenas. Un jour, il arriva à l'heure au cours, et ce jour-là, c'était plantation d'arbre. Quelques mois après ce cours d'agronomie, il alla voir si l'arbre qu'il avait planté avait poussé, et depuis ce jour, personne ne l'a revu. Plus aucune trace de lui.",
     sig: "Léa",
     date: "2026-12-14"
   },
   {
     title: "L'année où le cerisier qui ne donne plus de cerises a changé",
-    text: "On raconte qu'autre fois, There n'était encore qu'un champ, ou un seul cerisier errait. La légende rapporte qu'il ne donnait plus de cerise à cause de l'hiver glaciale qu'il a du passer. Et surtout qu'un homme confia que ce cerisier avait pointer son ombre du mauvais sens. Suite a ça il ne donna plus jamais de cerise.\n\nMais un beau jour un homme arriva devant et le regarda en le saluant comme pour habitude qu'il avait. Les jours qui suivent, les habitants autour de ce champs, remarquèrent l'apparition de quelque cerise.",
+    text: "On raconte qu'autrefois, There n'était encore qu'un champ, où un seul cerisier errait. La légende rapporte qu'il ne donnait plus de cerises à cause de l'hiver glacial qu'il a dû passer. Et surtout, qu'un homme confia que ce cerisier avait pointé son ombre du mauvais sens. Suite à ça, il ne donna plus jamais de cerises.\n\nMais un beau jour, un homme arriva devant et le regarda en le saluant, comme pour habitude qu'il avait. Les jours qui suivirent, les habitants autour de ce champ remarquèrent l'apparition de quelques cerises.",
     sig: "Lilou et Manon",
     date: "2026-11-26"
   },
   {
     title: "Un arbre magique",
-    text: "Il paraît qu'au début de l'hiver, il y avait une tradition : raconter une histoire vraie au tilleul qui se situe a cotée de la maison du maire. Cet arbre nous permet que si nous racontons une histoire vraie nous permettra de vivre un hiver protéger, mais s'il ne répéta pas exactement notre phrase dite avec notre voix la prophétie n'aurais pas lieux.",
+    text: "Il paraît qu'au début de l'hiver, il y avait une tradition : raconter une histoire vraie au tilleul qui se situe à côté de la maison du maire. Cet arbre nous permet que, si nous racontons une histoire vraie, nous puissions vivre un hiver protégé ; mais s'il ne répète pas exactement notre phrase, dite avec notre voix, la prophétie n'aura pas lieu.",
     sig: "Noan et Simon L.",
     date: "2026-11-26"
   },
   {
     title: "L'année où l'érable coupé la veille de la fête du lycée a changé",
-    text: "On raconte qu'autrefois, ou There n'était encore qu'un champ, ou la légende raconte qu'une année un érable a été coupé pile a la veille de la fête du lycée ce qui a changer la fête traditionnel du lycée.",
+    text: "On raconte qu'autrefois, où There n'était encore qu'un champ — la légende raconte qu'une année, un érable a été coupé pile à la veille de la fête du lycée, ce qui a changé la fête traditionnelle du lycée.",
     sig: "Anonyme",
     date: "2026-11-26"
   },
   {
     title: "L'année où le poirier planté par un inconnu, avant la première pierre a changé",
-    text: "On raconte qu'autrefois, du temps ou there venait de decouvrir un poirier planté par un inconnu.\n\nPersonne ne cest qui s'est, peut etre un élève, un professeur.. personne ne le saura, cela restera pour toujours le mystère du lycée de there",
+    text: "On raconte qu'autrefois, du temps où There venait de découvrir un poirier planté par un inconnu.\n\nPersonne ne sait qui c'est : peut-être un élève, un professeur… Personne ne le saura, cela restera pour toujours le mystère du lycée de There.",
     sig: "Élève anonyme",
     date: "2026-11-26"
   },
   {
     title: "Ce que l'érable coupé la veille de la fête du lycée cache depuis cent ans",
-    text: "On raconte qu'autre fois, un érable était le pilier du lycée thère. La veille de la fête du lycée les élèves avaient prévu de le couper sauf qu'il cache des secrets que nulle ne doit réveller! On y a retrouver une empreinte dans son écorce ce qui a alerté les élèves car une de leur camarade avait disparue la veille. Il y a cent ans on a retrouvé une mains sortir de ses racines. Apparemment il ne piège dans ses racines que les élèves malsains de cette établissement comme un protecteur des élèves maltraités.",
+    text: "On raconte qu'autrefois, un érable était le pilier du lycée de Thère. La veille de la fête du lycée, les élèves avaient prévu de le couper, sauf qu'il cache des secrets que nulle ne doit révéler ! On y a retrouvé une empreinte dans son écorce, ce qui a alerté les élèves, car une de leurs camarades avait disparu la veille. Il y a cent ans, on a retrouvé une main sortir de ses racines. Apparemment, il ne piège dans ses racines que les élèves malsains de cet établissement, comme un protecteur des élèves maltraités.",
     sig: "Anonyme",
     date: "2026-11-26"
   },
   {
     title: "L'interdit qui protège les trois arbres plantés en ligne, par trois promotions différentes",
-    text: "On raconte qu'autrefois dans le temps où There n'étais encore qu'un champ ces arbres planté par lignes de trois, et qui avaient des feuilles rouges meme en hiver était appelé les veilleurs pourpre du a leur couleur de feuilles et a leur position ils veillait sur le champs et encore apres sur les eleves dans la cours, on raconte aussi que chaque arbre retient un eleves en particulier.\n\nCelui qui parlait le plus, celui qui pleurait le plus et celui qui rigolait le plus. Du a sa un interdit a été posé : « Ne donne jamais ton vrai prénom à cet arbre », car il pourrait ce rappeler de toi et faire de ton futur a There un enfer.",
+    text: "On raconte qu'autrefois, dans le temps où There n'était encore qu'un champ, ces arbres plantés par lignes de trois, et qui avaient des feuilles rouges même en hiver, étaient appelés les veilleurs pourpres. Du à leur couleur de feuilles et à leur position, ils veillaient sur le champ, et encore après sur les élèves dans la cour. On raconte aussi que chaque arbre retient un élève en particulier.\n\nCelui qui parlait le plus, celui qui pleurait le plus et celui qui rigolait le plus. C'est pourquoi un interdit a été posé : « Ne donne jamais ton vrai prénom à cet arbre », car il pourrait se rappeler de toi et faire de ton futur à There un enfer.",
     sig: "Une élève anonyme",
     date: "2026-11-26"
   },
   {
     title: "Le tilleul qui fleurit en plein janvier et la promesse de Thère",
-    text: "On raconte qu'autrefois, du temps où There n'était encore un champ ou des animaux nommé des vaches y vivaient. En plein milieu de ce champ ce situer un grand château, qui au fur et a mesure du temps c'est transformé en un énorme lycée agricole ou étudie des jeunes élèves qui veulent être dans le domaine de l'agricole.\n\nOn raconte qu'autrefois dans ce château vivaient des nobles qui avaient des chevaux et c est chevaux sont rester pendant un long moment, mais a l'heure d'aujourd'hui ils ont étaient remplacé par des animaux nommés les vaches qui font les bonheur du lycée, ce magnifique châteaux qui ses transformé en un endroit pour étudier, un endroit plein de bien vivre.",
+    text: "On raconte qu'autrefois, du temps où There n'était encore un champ où des animaux nommés vaches vivaient. En plein milieu de ce champ se situait un grand château, qui au fur et à mesure du temps s'est transformé en un énorme lycée agricole où étudient des jeunes élèves qui veulent être dans le domaine agricole.\n\nOn raconte qu'autrefois, dans ce château, vivaient des nobles qui avaient des chevaux, et ces chevaux sont restés pendant un long moment. Mais à l'heure d'aujourd'hui, ils ont été remplacés par des animaux nommés les vaches, qui font le bonheur du lycée. Ce magnifique château s'est transformé en un endroit pour étudier, un endroit plein de bien-vivre.",
     sig: "Anonyme",
     tree: "N2",
     date: "2026-11-26"
   },
   {
     title: "Ce que le noyer sème en pleurant",
-    text: "On dit qu'il y a longtemps un enfant déçu par ses parents, brisé par la trahison, alla planter une coquille dont il ne connaissait pas le nom. Il savait seulement qu'en son coeur se cachait la promesse d'un fidèle compagnon.\n\nLa croissance lente de ce noyer planté ne permit pas à son jeune propriétaire d'en apprécier les fruits. Mais le noyer réputé solide, fiable et intègre devint alors le refuge des voeux des élèves qui s'installaient à son pied. Et en guise de preuve d'une promesse tenue, le Noyer dépose ses fruits que personne ne ramasse sous peine de voir le vœu perdu à jamais. Seule trace d'un visiteur bienveillant, l'empreinte de la main de l'enfant qui avait, jadis, planté ce compagnon.\n\nOn dit que son esprit est devenu le gardien des voeux du lycée de Thère.",
+    text: "On dit qu'il y a longtemps un enfant déçu par ses parents, brisé par la trahison, alla planter une coquille dont il ne connaissait pas le nom. Il savait seulement qu'en son cœur se cachait la promesse d'un fidèle compagnon.\n\nLa croissance lente de ce noyer planté ne permit pas à son jeune propriétaire d'en apprécier les fruits. Mais le noyer, réputé solide, fiable et intègre, devint alors le refuge des vœux des élèves qui s'installaient à son pied. Et en guise de preuve d'une promesse tenue, le Noyer dépose ses fruits que personne ne ramasse, sous peine de voir le vœu perdu à jamais. Seule trace d'un visiteur bienveillant, l'empreinte de la main de l'enfant qui avait, jadis, planté ce compagnon.\n\nOn dit que son esprit est devenu le gardien des vœux du lycée de Thère.",
     sig: "Aurélie from CDI",
     date: "2026-11-23"
   },
